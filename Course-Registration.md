@@ -7,8 +7,8 @@ Students can manage their course selections through the portal.
 1. Sign in to the portal.
 2. Open the Courses section.
 3. Select Course Registration.
-4. Review available courses.
-5. Select the appropriate courses.
+4. Check available courses.
+5. Select the courses you want to register for.
 6. Submit your registration.
 
 ## Important Notes
